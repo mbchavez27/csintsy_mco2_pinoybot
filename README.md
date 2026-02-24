@@ -2,7 +2,7 @@
 
 **Repo for CSINTSY MCO2 PinoyBot**
 
-PinoyBot is a word-level **language identifier** designed for Filipino-English code-switched text. This supervised machine learning classifier can accurately label each word in a sentence as **Filipino, English, code-switched, named entity, number, symbol, abbreviation, expression, or unknown**, helping improve NLP applications like sentiment analysis, machine translation, and speech recognition in multilingual Filipino contexts.
+PinoyBot is a word-level language identifier designed for Filipino-English code-switched text. This supervised machine learning classifier can accurately label each word in a sentence as Filipino, English, code-switched, named entity, number, symbol, abbreviation, expression, or unknown, helping improve NLP applications like sentiment analysis, machine translation, and speech recognition in multilingual Filipino contexts. It also earned 3rd place in a CSINTSY cross-section competition, achieving 94.16% accuracy and a 0.94 weighted F1 score.
 
 ## Features
 
